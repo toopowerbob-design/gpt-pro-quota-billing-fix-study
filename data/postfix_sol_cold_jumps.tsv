@@ -1,0 +1,3 @@
+source_line	accepted	audit_reason	epoch	from_sample_index	to_sample_index	from_percent	to_percent	last_old_utc	first_new_utc	status	foreign_activity_clear
+1	True	confirmed_no_foreign_activity and raw samples matched	6	282	283	36	37	2026-11-27T05:35:22.986895Z	2026-11-27T05:35:49.197603Z	confirmed_no_foreign_activity	True
+2	True	confirmed_no_foreign_activity and raw samples matched	6	518	519	37	38	2026-11-27T06:25:19.320424Z	2026-11-27T06:25:29.791669Z	confirmed_no_foreign_activity	True

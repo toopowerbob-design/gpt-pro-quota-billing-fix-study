@@ -1,0 +1,156 @@
+{
+  "verified_date_taipei": "2026-11-19",
+  "sources": {
+    "api": "https://developers.openai.com/api/docs/pricing.md",
+    "subscription": "https://learn.chatgpt.com/docs/pricing.md",
+    "speed": "https://learn.chatgpt.com/docs/agent-configuration/speed.md",
+    "cache": "https://developers.openai.com/api/docs/guides/prompt-caching"
+  },
+  "unit": "per_1000000_tokens",
+  "study_input_limit_per_request": 272000,
+  "api_ultrafast_offer": {
+    "until_inclusive": "2027-02-28",
+    "list_from": "2027-03-01",
+    "timezone": "America/Los_Angeles"
+  },
+  "api_cache_write": {
+    "default_30_min": 1.25,
+    "responses_12_hour_minimum": 2.5
+  },
+  "models": {
+    "gpt-6.2-astra": {
+      "api_standard_usd": {
+        "short": {
+          "uncached_input": 8,
+          "cached_input": 0.4,
+          "output": 40
+        },
+        "long": {
+          "uncached_input": 16,
+          "cached_input": 0.8,
+          "output": 60
+        }
+      },
+      "api_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast_promo": 3,
+        "ultrafast_list": 6
+      },
+      "purchased_credits_standard": {
+        "uncached_input": 200,
+        "cached_input": 10,
+        "output": 1000
+      },
+      "included_usage_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast": 6
+      },
+      "purchased_credits_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast_promo": 3,
+        "ultrafast_list": 6
+      }
+    },
+    "gpt-6.2-sol": {
+      "api_standard_usd": {
+        "short": {
+          "uncached_input": 2,
+          "cached_input": 0.1,
+          "output": 10
+        },
+        "long": {
+          "uncached_input": 4,
+          "cached_input": 0.2,
+          "output": 15
+        }
+      },
+      "api_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast_promo": 3,
+        "ultrafast_list": 6
+      },
+      "purchased_credits_standard": {
+        "uncached_input": 50,
+        "cached_input": 2.5,
+        "output": 250
+      },
+      "included_usage_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast": 6
+      },
+      "purchased_credits_multiplier": {
+        "default": 1,
+        "priority": 2,
+        "ultrafast_promo": 3,
+        "ultrafast_list": 6
+      }
+    },
+    "gpt-6.1-terra": {
+      "api_standard_usd": {
+        "short": {
+          "uncached_input": 1,
+          "cached_input": 0.05,
+          "output": 5
+        },
+        "long": {
+          "uncached_input": 2,
+          "cached_input": 0.1,
+          "output": 7.5
+        }
+      },
+      "api_multiplier": {
+        "default": 1,
+        "priority": 2
+      },
+      "purchased_credits_standard": {
+        "uncached_input": 25,
+        "cached_input": 1.25,
+        "output": 125
+      },
+      "included_usage_multiplier": {
+        "default": 1,
+        "priority": 2.5
+      },
+      "purchased_credits_multiplier": {
+        "default": 1,
+        "priority": 2
+      }
+    },
+    "gpt-6-luna": {
+      "api_standard_usd": {
+        "short": {
+          "uncached_input": 0.1,
+          "cached_input": 0.01,
+          "output": 0.5
+        },
+        "long": {
+          "uncached_input": 0.2,
+          "cached_input": 0.02,
+          "output": 0.75
+        }
+      },
+      "api_multiplier": {
+        "default": 1,
+        "priority": 2
+      },
+      "purchased_credits_standard": {
+        "uncached_input": 2.5,
+        "cached_input": 0.25,
+        "output": 12.5
+      },
+      "included_usage_multiplier": {
+        "default": 1,
+        "priority": 2.5
+      },
+      "purchased_credits_multiplier": {
+        "default": 1,
+        "priority": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+interval	period	end_time_taipei	valid_tasks	input_tokens	cached_tokens	output_tokens	reasoning_tokens	api_usd	note
+23->24	pre_fix	2026-11-25T22:03+08:00	1469	131488338	128389248	125910	92930	20.2962	cross_segment_trend_only_not_paired_full_point
+24->25	pre_fix	2026-11-26T01:19+08:00	1848	165046989	161877760	146782	106048	23.9941	cross_segment_trend_only_not_paired_full_point
+25->26	pre_fix	2026-11-26T04:41+08:00	2273	203637452	200159360	180411	129407	28.7762	cross_segment_trend_only_not_paired_full_point
+26->27	pre_fix	2026-11-26T07:31+08:00	1884	169253068	166533760	154525	112314	23.6372	cross_segment_trend_only_not_paired_full_point
+29->30	post_fix	2026-11-26T21:46+08:00	1685	152947955	150008448	130781	92224	22.1877	cross_segment_trend_only_not_paired_full_point

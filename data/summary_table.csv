@@ -1,0 +1,5 @@
+model,effort,service_tier,workload,period,full_points,quota_points,jobs_0_10s,jobs_60s,api_usd_per_1pct_0_10s,api_usd_per_1pct_60s,representative_usd_per_1pct,monthly_mult_0_10s,monthly_mult_60s,representative_monthly_mult
+gpt-6.2-astra,ultra,default,short_file_cold,post_fix,2,34%_and_35%,36-42,32-46,17.3549-19.2960,15.4015-22.4879,18.3,14.93-16.59,13.25-19.34,15.7
+gpt-6.2-sol,max,default,short_file_cold,pre_fix,2,11%_and_14%,221-244,219-246,28.3050-28.6999,28.0758-28.9360,28.5,24.34-24.68,24.15-24.88,24.5
+gpt-6.2-sol,max,default,short_file_cold,post_fix,1,37%,199-205,195-209,23.7629-24.4511,23.3066-25.0286,24.1,20.44-21.03,20.04-21.52,20.7
+gpt-6.2-sol,max,default,short_file_hot_cache,post_fix,1,40%-to-41%,1737-1742,1737-1749,22.2888-22.3403,22.2888-22.4103,22.3,19.17-19.21,19.17-19.27,19.2

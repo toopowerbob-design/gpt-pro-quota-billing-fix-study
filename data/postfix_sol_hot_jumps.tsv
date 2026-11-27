@@ -1,0 +1,11 @@
+source_line	accepted	audit_reason	epoch	from_sample_index	to_sample_index	from_percent	to_percent	last_old_utc	first_new_utc	status	foreign_activity_clear
+2	True	confirmed_no_foreign_activity and raw samples matched	10	1614	1615	23	24	2026-11-25T14:03:31.804005Z	2026-11-25T14:03:42.211032Z	confirmed_no_foreign_activity	True
+3	True	confirmed_no_foreign_activity and raw samples matched	18	2652	2653	24	25	2026-11-25T17:19:33.644498Z	2026-11-25T17:19:43.527630Z	confirmed_no_foreign_activity	True
+4	True	confirmed_no_foreign_activity and raw samples matched	21	3850	3851	25	26	2026-11-25T20:41:08.208884Z	2026-11-25T20:41:18.014625Z	confirmed_no_foreign_activity	True
+5	True	confirmed_no_foreign_activity and raw samples matched	22	4858	4859	26	27	2026-11-25T23:31:38.252575Z	2026-11-25T23:31:48.233246Z	confirmed_no_foreign_activity	True
+1	True	confirmed_no_foreign_activity and raw samples matched	3	538	539	22	23	2026-11-25T07:15:30.879764Z	2026-11-25T07:15:41.307400Z	confirmed_no_foreign_activity	True
+6	True	confirmed_no_foreign_activity and raw samples matched	36	6610	6611	28	29	2026-11-26T07:45:19.792179Z	2026-11-26T07:45:30.329517Z	confirmed_no_foreign_activity	True
+7	True	confirmed_no_foreign_activity and raw samples matched	38	7864	7865	29	30	2026-11-26T13:46:00.402212Z	2026-11-26T13:46:10.594142Z	confirmed_no_foreign_activity	True
+8	True	confirmed_no_foreign_activity and raw samples matched	66	9776	9777	31	32	2026-11-26T21:27:10.853202Z	2026-11-26T21:27:20.745729Z	confirmed_no_foreign_activity	True
+9	True	confirmed_no_foreign_activity and raw samples matched	68	12705	12706	39	40	2026-11-27T14:16:04.282387Z	2026-11-27T14:16:14.831929Z	confirmed_no_foreign_activity	True
+10	True	confirmed_no_foreign_activity and raw samples matched	68	14385	14386	40	41	2026-11-27T22:05:53.114466Z	2026-11-27T22:06:13.903187Z	confirmed_no_foreign_activity	True
