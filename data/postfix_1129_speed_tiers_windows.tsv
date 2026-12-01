@@ -1,0 +1,97 @@
+cell_id	model	effort	service_tier	workload	period	record_type	point_index	percent_points	from_percent	to_percent	lag_seconds	bound	requests	qualified_tasks	input	cached	uncached	cache_write	output_including_reasoning	reasoning_subset	api_standard_usd
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	0	definite	115	114	14850757	3518080	11332677	0	75237	68279	23.76953200
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	0	possible	117	116	15191097	3579264	11611833	0	76713	69637	24.34872240
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	10	definite	115	114	14850757	3518080	11332677	0	75237	68279	23.76953200
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	10	possible	117	116	15191097	3579264	11611833	0	76713	69637	24.34872240
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	30	definite	114	113	14726399	3487488	11238911	0	74723	67823	23.57380080
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	30	possible	118	117	15302664	3609856	11692808	0	77443	70304	24.52103160
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	60	definite	112	111	14479461	3426304	11053157	0	73343	66565	23.18237440
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	outer_window		2	45	46	60	possible	118	117	15302664	3609856	11692808	0	77443	70304	24.52103160
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	0	definite	64	63	7597247	1957888	5639359	0	42909	39023	11.90359680
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	0	possible	66	65	7831608	2019072	5812536	0	44315	40310	12.27012920
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	10	definite	64	63	7597247	1957888	5639359	0	42909	39023	11.90359680
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	10	possible	66	65	7831608	2019072	5812536	0	44315	40310	12.27012920
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	30	definite	63	62	7491027	1927296	5563731	0	42309	38482	11.74328160
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	30	possible	67	66	7943175	2049664	5893511	0	45045	40977	12.44243840
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	60	definite	62	61	7355548	1896704	5458844	0	41392	37622	11.52127840
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	1	1	45	45	60	possible	67	66	7943175	2049664	5893511	0	45045	40977	12.44243840
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	0	definite	50	50	7147290	1529600	5617690	0	31588	28582	11.70422000
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	0	possible	52	52	7465709	1590784	5874925	0	33138	30001	12.24030840
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	10	definite	50	50	7147290	1529600	5617690	0	31588	28582	11.70422000
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	10	possible	52	52	7465709	1590784	5874925	0	33138	30001	12.24030840
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	30	definite	49	49	7022932	1499008	5523924	0	31074	28126	11.50848880
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	30	possible	53	53	7571929	1621376	5950553	0	33738	30542	12.40062360
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	60	definite	47	47	6775994	1437824	5338170	0	29694	26868	11.11706240
+sol_max_fast	gpt-6.2-sol	max	priority	read_short	post_fix	point_window	2	1	46	46	60	possible	54	54	7707408	1651968	6055440	0	34655	31402	12.62262680
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	0	definite	40	40	5031501	1223680	3807821	0	27691	25228	8.01492000
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	0	possible	42	42	5275051	1284864	3990187	0	28895	26304	8.39781040
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	10	definite	40	40	5031501	1223680	3807821	0	27691	25228	8.01492000
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	10	possible	42	42	5275051	1284864	3990187	0	28895	26304	8.39781040
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	30	definite	38	38	4792046	1162496	3629550	0	26215	23860	7.63749960
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	30	possible	44	44	5475827	1284864	4190963	0	29947	27237	8.80988240
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	60	definite	36	36	4558757	1101312	3457445	0	25211	22983	7.27713120
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	outer_window		2	48	49	60	possible	46	46	5703117	1346048	4357069	0	31135	28311	9.16009280
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	0	definite	19	19	2483071	581248	1901823	0	13818	12656	3.99995080
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	0	possible	21	21	2796974	642432	2154542	0	15018	13716	4.52350720
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	10	definite	18	18	2296070	550656	1745414	0	13111	12004	3.67700360
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	10	possible	21	21	2796974	642432	2154542	0	15018	13716	4.52350720
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	30	definite	17	17	2168669	520064	1648605	0	12492	11434	3.47413640
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	30	possible	23	23	2997750	642432	2355318	0	16070	14649	4.93557920
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	60	definite	15	15	1794672	458880	1335792	0	11431	10490	2.83178200
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	1	1	48	48	60	possible	25	25	3225040	703616	2521424	0	17258	15723	5.28578960
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	0	definite	20	20	2361429	611840	1749589	0	13216	11992	3.69252200
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	0	possible	22	22	2665078	673024	1992054	0	14534	13168	4.19675040
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	10	definite	20	20	2361429	611840	1749589	0	13216	11992	3.69252200
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	10	possible	23	23	2852079	703616	2148463	0	15241	13820	4.51969760
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	30	definite	18	18	2121974	550656	1571318	0	11740	10624	3.31510160
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	30	possible	24	24	2979480	734208	2245272	0	15860	14390	4.72256480
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	60	definite	16	16	1888685	489472	1399213	0	10736	9747	2.95473320
+sol_max_ultrafast	gpt-6.2-sol	max	ultrafast	read_short	post_fix	point_window	2	1	49	49	60	possible	26	26	3353477	795392	2558085	0	16921	15334	5.36491920
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	0	definite	23	23	2555988	337536	2218452	0	2158	611	17.96895040
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	0	possible	25	25	2949124	362496	2586628	0	2357	679	20.93230240
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	10	definite	23	23	2555988	337536	2218452	0	2158	611	17.96895040
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	10	possible	25	25	2949124	362496	2586628	0	2357	679	20.93230240
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	30	definite	23	23	2555988	337536	2218452	0	2158	611	17.96895040
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	30	possible	26	26	3160907	362496	2798411	0	2446	712	22.63012640
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	60	definite	22	22	2374631	312576	2062055	0	2054	581	16.70363040
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	outer_window		2	51	52	60	possible	26	26	3160907	362496	2798411	0	2446	712	22.63012640
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	0	definite	11	11	1140813	124800	1016013	0	969	220	8.21678400
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	0	possible	13	13	1473180	124800	1348380	0	1205	333	10.88516000
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	10	definite	11	11	1140813	124800	1016013	0	969	220	8.21678400
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	10	possible	13	13	1473180	124800	1348380	0	1205	333	10.88516000
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	30	definite	10	10	1042540	124800	917740	0	882	199	7.42712000
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	30	possible	14	14	1684963	124800	1560163	0	1294	366	12.58298400
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	60	definite	9	9	944268	124800	819468	0	800	179	6.63766400
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	1	1	51	51	60	possible	14	14	1684963	124800	1560163	0	1294	366	12.58298400
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	0	definite	11	11	1294591	212736	1081855	0	1059	313	8.78229440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	0	possible	13	13	1596528	237696	1358832	0	1282	424	11.01701440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	10	definite	11	11	1294591	212736	1081855	0	1059	313	8.78229440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	10	possible	13	13	1596528	237696	1358832	0	1282	424	11.01701440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	30	definite	11	11	1294591	212736	1081855	0	1059	313	8.78229440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	30	possible	14	14	1694801	237696	1457105	0	1369	445	11.80667840
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	60	definite	10	10	1113234	187776	925458	0	955	283	7.51697440
+astra_ultra_fast	gpt-6.2-astra	ultra	priority	read_short	post_fix	point_window	2	1	52	52	60	possible	15	15	1793073	237696	1555377	0	1451	465	12.59613440
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	0	definite	4	4	765147	74880	690267	0	506	257	5.57232800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	0	possible	6	6	1106707	99840	1006867	0	719	323	8.12363200
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	10	definite	4	4	765147	74880	690267	0	506	257	5.57232800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	10	possible	6	6	1106707	99840	1006867	0	719	323	8.12363200
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	30	definite	3	3	553356	74880	478476	0	403	222	3.87388000
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	30	possible	6	6	1106707	99840	1006867	0	719	323	8.12363200
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	60	definite	3	3	553356	74880	478476	0	403	222	3.87388000
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	outer_window		2	54	55	60	possible	7	7	1318499	99840	1218659	0	876	407	9.82424800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	0	definite	2	2	341565	49920	291645	0	312	192	2.36560800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	0	possible	4	4	765142	74880	690262	0	501	250	5.57208800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	10	definite	2	2	341565	49920	291645	0	312	192	2.36560800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	10	possible	4	4	765142	74880	690262	0	501	250	5.57208800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	30	definite	2	2	341565	49920	291645	0	312	192	2.36560800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	30	possible	4	4	765142	74880	690262	0	501	250	5.57208800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	60	definite	1	1	211788	24960	186828	0	141	79	1.51024800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	1	1	54	54	60	possible	5	5	976934	74880	902054	0	658	334	7.27270400
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	0	definite	1	1	211791	0	211791	0	103	35	1.69844800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	0	possible	3	3	553356	49920	503436	0	309	103	4.05981600
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	10	definite	1	1	211791	0	211791	0	103	35	1.69844800
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	10	possible	3	3	553356	49920	503436	0	309	103	4.05981600
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	30	definite	0	0	0	0	0	0	0	0	0.00000000
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	30	possible	3	3	553356	49920	503436	0	309	103	4.05981600
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	60	definite	0	0	0	0	0	0	0	0	0.00000000
+astra_ultra_ultrafast	gpt-6.2-astra	ultra	ultrafast	read_short	post_fix	point_window	2	1	55	55	60	possible	4	4	683133	74880	608253	0	480	216	4.91517600
